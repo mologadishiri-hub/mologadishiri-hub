@@ -32,7 +32,6 @@ I am developing my technical skills through practical projects, hands-on exercis
 | SQL & Databases | SQL, Databricks |
 | Data Visualisation | Excel Charts, Databricks Dashboards |
 | Business Intelligence | Power BI (Learning) |
-| Programming | Python (Learning) |
 | Project Documentation | GitHub, Miro |
 
 ### Technologies
