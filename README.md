@@ -1,100 +1,165 @@
-<p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1200&color=2F81F7&width=1000&lines=Hi,+My+Name+is+Mologadi+Shiri+%F0%9F%91%8B;%E2%9A%A1+16+Years+in+the+Power+Generation+Industry;%F0%9F%8F%AD+Unit+Controller,+Performance+and+Testing+Technician;%F0%9F%94%8D+Quality+Assurance+Officer;%F0%9F%93%8A+Data+Analyst+in+Training" alt="Typing animation" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Mologadi+Shiri+%F0%9F%91%8B;16+Years+of+Power+Generation+Experience;Operations+%7C+Quality+Assurance+%7C+Analytics;Turning+Data+into+Meaningful+Insights" alt="Typing SVG" />
 </p>
 
-### Aspiring Data Analyst | Operations Analytics | Business Intelligence
+<h3 align="center">Data Analytics | Operations Analytics | Business Intelligence</h3>
 
-Turning operational data into meaningful insights that support better business decisions.
+<p align="center">
+  Transforming operational experience and data into meaningful insights that support better business decisions.
+</p>
 
----
-
-## 👩‍💻 About Me
-
-I'm an aspiring Data Analyst with an operations background and an interest in transforming data into meaningful business insights.
-
-My experience in operations and power generation has shaped my interest in using data to understand performance, identify trends, investigate problems and support informed decision-making.
-
-I am developing my technical skills through practical projects, hands-on exercises and continuous learning.
-
-- 📊 Interested in Data Analytics and Business Intelligence.
-- ⚙️ Background in operations and power generation.
-- 🔍 Passionate about analysing data and solving business problems.
-- 📚 Currently developing my skills in SQL, Power BI and Python.
-- 🏅 ISO 9001:2015 Certified.
+<p align="center">
+  <a href="https://mologadi-personal-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/🌐_MY_PORTFOLIO-Visit_Website-2F81F7?style=for-the-badge" />
+  </a>
+  <a href="https://www.linkedin.com/in/mologadi-r-shiri-956b9983/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-## 🛠️ Technical Skills
+## 👩🏽‍💻 About Me
 
-| Category | Tools |
-|---|---|
-| Data Analysis | Microsoft Excel, PivotTables |
-| SQL & Databases | SQL, Databricks |
-| Data Visualisation | Excel Charts, Databricks Dashboards |
-| Business Intelligence | Power BI (Learning) |
-| Project Documentation | GitHub, Miro |
+I'm an aspiring Data Analyst with approximately 16 years of experience in the power-generation industry, bringing together operational knowledge, quality assurance experience and a growing passion for data analytics.
 
-### Technologies
+My professional journey began in power generation, where I developed practical experience in operations, equipment performance, technical environments and quality assurance.
+
+I'm now combining that industry experience with data analytics to explore how data can help organisations understand operational performance, identify patterns, investigate problems and make informed decisions.
+
+I believe that combining industry knowledge with analytical thinking can create meaningful business value.
+
+### ⚡ Professional Background
+
+- Approximately 16 years of experience in the power-generation environment.
+- Experience across plant operations, technical functions and quality assurance.
+- ISO 9001:2015 certified.
+- Transitioning into Data Analytics and Business Intelligence.
+- Developing practical analytical solutions through real-world case studies.
+
+### 🔍 Areas of Interest
+
+- Operations and Production Analytics.
+- Equipment Reliability and Maintenance Analytics.
+- Business Intelligence.
+- Data Visualisation and Reporting.
+- Performance Monitoring and Decision Support.
+
+---
+
+## 🛠️ Technical Skills & Tools
+
+### 📊 Data Analytics
 
 <p>
 <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white"/>
+</p>
+
+### 📈 Business Intelligence & Visualisation
+
+<p>
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white"/>
+</p>
+
+### 💻 Development & Collaboration
+
+<p>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Miro-FFD02F?style=for-the-badge&logo=miro&logoColor=black"/>
 </p>
 
 ---
 
-## 📂 Featured Projects
+## 📂 Featured Data Analytics Projects
 
-### ☕ Bright Coffee Shop – Sales Performance Analysis
+### ☕ 1. Bright Coffee Shop – Sales Performance Analytics
 
-An end-to-end data analytics case study analysing 149,116 sales transactions covering January to June 2023.
+An end-to-end sales analytics case study analysing 149,116 transactions covering January to June 2023.
 
-**Project activities:**
-- Data ingestion and validation using Databricks.
-- SQL analysis of revenue, products, stores and sales trends.
-- Sales analysis and visualisation using Microsoft Excel.
-- Interactive dashboard development in Databricks.
+**Project highlights:**
+- Data ingestion and preparation using Databricks.
+- SQL-based analysis of revenue, product performance and sales trends.
+- Data analysis and visualisation using Microsoft Excel.
+- Interactive dashboard development.
 - Business insights and management recommendations.
 
-**Tools:** Databricks SQL, Microsoft Excel, GitHub, Miro and PowerPoint.
+**Technologies:** Databricks SQL | Microsoft Excel | GitHub | Miro | PowerPoint
 
-[![View Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github)](https://github.com/mologadishiri-hub/Bright-Coffee-Shop-Case-Study)
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github)](https://github.com/mologadishiri-hub/Bright-Coffee-Shop-Case-Study)
 
-### 📺 Bright TV Viewership Analytics
+### 📺 2. BrightTV – Viewership Analytics
 
-A data analytics project focused on exploring television viewership patterns and extracting meaningful insights.
+An audience analytics project exploring television viewing behaviour, channel performance, viewer demographics and consumption patterns.
 
-[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/mologadishiri-hub/BrightTV_Viewership_Analytics)
+**Project highlights:**
+- Analysis of 10,000 recorded viewing sessions.
+- Viewer demographics and audience segmentation.
+- Channel performance analysis.
+- Viewing behaviour and consumption patterns.
+- Dashboard development using Databricks, Power BI and Looker Studio.
+- Business recommendations to support audience engagement and subscriber growth.
 
-### 🗄️ SQL Practice & Exercises
+**Technologies:** Databricks SQL | Power BI | Looker Studio | GitHub
 
-Practical SQL exercises covering data retrieval, filtering, sorting, date functions and analytical queries.
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github)](https://github.com/mologadishiri-hub/BrightTV_Viewership_Analytics)
 
-[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/mologadishiri-hub/SQL_Exercises)
+### 🗄️ 3. SQL Practice & Exercises
+
+A collection of practical SQL exercises covering data retrieval, filtering, sorting, date functions and analytical queries.
+
+**Technologies:** SQL | MySQL
+
+[![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github)](https://github.com/mologadishiri-hub/SQL_Exercises)
 
 ---
 
-## 🌱 Current Learning Journey
+## 🌱 Current Learning & Development
+
+I'm continuously expanding my technical capabilities through practical projects and structured learning.
 
 - Advanced SQL and analytical queries.
-- Power BI dashboards and data modelling.
-- DAX calculations and business intelligence.
+- Power BI data modelling and DAX.
 - Python for data analysis.
+- Data engineering and transformation.
 - Operational and maintenance performance analytics.
+- Front-end web development.
 
 ---
 
 ## 🎯 Career Interests
 
-Data Analytics | Business Intelligence | Operations Analytics | Production Analytics | Remote Data Opportunities
+I'm interested in opportunities across:
+
+**Data Analytics | Business Intelligence | Operations Analytics | Production Analytics | Performance Analytics**
+
+Open to worldwide remote opportunities.
 
 ---
 
-## 📫 Connect With Me
+## 📫 Let's Connect!
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mologadishiri-hub)
+<p align="center">
+  <a href="https://www.linkedin.com/in/mologadi-r-shiri-956b9983/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/mologadishiri-hub">
+    <img src="https://img.shields.io/badge/GitHub-Follow_my_work-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://mologadi-personal-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit_Website-2F81F7?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
+</p>
 
-</div> 
+<p align="center">
+  ✨ Combining industry experience, analytical thinking and technology to solve meaningful business problems.
+</p>
+
+<p align="center">
+  © 2026 Mologadi Shiri. All Rights Reserved.
+</p>
